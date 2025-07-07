@@ -6,11 +6,11 @@ Customers frequently forget to carry their store loyalty or membership cards whe
 
 Secondly, with many businesses issuing their own plastic loyalty cards, it becomes increasingly inconvenient for customers to carry multiple cards in their wallets. This physical burden discourages frequent use, limits customer engagement with loyalty programs, and ultimately reduces the effectiveness of such initiatives for businesses.
 
-Customers want the benefits of loyalty programs without the hassle of remembering or carrying multiple plastic cards. Meanwhile, businesses want their loyalty programs to succeed — which depends on customers actually using their cards.
+Customers want the benefits of loyalty programs without the hassle of remembering or carrying multiple plastic cards. Meanwhile, businesses want their loyalty programs to succeed - which depends on customers actually using their cards.
 
 ## Solution Overview:
 
-Objective of this initiative is to deliver a mobile-based solution that effectively solves this problem for both customers and businesses — leveraging the fact that, today, mobile devices have become an inseparable part of people’s daily lives.
+Core objective of this initiative is to deliver a mobile-based solution that effectively solves this problem for both customers and businesses — leveraging the fact that, today, mobile devices have become an inseparable part of people’s daily lives.
 
 TODO: Describe overview of the solution and it will solve the problem differently ?
 
