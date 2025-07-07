@@ -1,6 +1,6 @@
 # Problem Statement : 
 
-Customers frequently forget to carry their store loyalty or membership cards when shopping — often leaving them at home, in their car, or misplacing them altogether. In some cases, cards are lost and customers don’t have the time or motivation to get a new one. As a result, they miss out on valuable rewards, discounts, or benefits they’ve earned as cardholders.
+Customers frequently forget to carry their store loyalty or membership cards when shopping - often leaving them at home, in their car, or misplacing them altogether. In some cases, cards are lost and customers don’t have the time or motivation to get a new one. As a result, they miss out on valuable rewards, discounts, or benefits they’ve earned as cardholders.
 
 Secondly, with many businesses issuing their own plastic loyalty cards, it becomes increasingly inconvenient for customers to carry multiple cards in their wallets. This physical burden discourages frequent use, limits customer engagement with loyalty programs, and ultimately reduces the effectiveness of such initiatives for businesses.
 
